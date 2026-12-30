@@ -1,2 +1,2 @@
-# forge-fitness
-TBD
+# forge-fitness-frontend
+Frontend README for Forge Fitness (Angular)
