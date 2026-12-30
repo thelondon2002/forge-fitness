@@ -1,2 +1,2 @@
 # forge-fitness-frontend
-Frontend README for Forge Fitness (Angular)
+Frontend README for Forge Fitness (React)
